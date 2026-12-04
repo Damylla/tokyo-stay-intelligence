@@ -1,0 +1,9 @@
+metric,value
+Underprediction %,47.41522230595328
+Overprediction %,52.58477769404672
+Exact Prediction %,0.0
+Mean Residual,4553.208341317057
+Median Residual,-406.12109375
+Residual Skewness,28.63416511290219
+MAPE,30.484966339971077
+Median APE,22.053753167229733

@@ -84,8 +84,16 @@
         "regressor__regressor__learning_rate": 0.03,
         "regressor__regressor__colsample_bytree": 0.7
     },
-    "holdout_evaluated": false,
+    "holdout_evaluated": true,
     "python_version": "3.14.3",
     "sklearn_version": "1.9.1",
-    "xgboost_version": "3.4.1"
+    "xgboost_version": "3.4.1",
+    "holdout_metrics": {
+        "mae": 10084.014961872115,
+        "rmse": 49617.24302194579,
+        "median_ae": 4429.814140625,
+        "r2": 0.05984335702156396,
+        "mean_error": 4553.208341317057,
+        "baseline_improvement_pct": 29.335115426622426
+    }
 }
