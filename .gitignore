@@ -242,4 +242,13 @@ visualizations/*.html
 # Local machine learning artifacts
 artifacts/*.joblib
 artifacts/*.pkl
-data/processed/ml/ 
+data/processed/ml/
+
+# Private model exports, compressed listings and local credentials
+*.joblib
+*.pkl
+*.pickle
+*.parquet
+*.csv.gz
+*.pem
+*.key

@@ -1,0 +1,145 @@
+:root {
+    --accent: #2dd4bf;
+    --background: #0b1220;
+    --surface: #152033;
+    --border: #26364b;
+    --muted: #94a3b8;
+}
+
+.stApp {
+    background: radial-gradient(
+        ellipse at top right,
+        #13283b 0%,
+        #0b1220 45%
+    );
+}
+
+[data-testid="stSidebar"] {
+    background: #101a29;
+    border-right: 1px solid var(--border);
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1450px;
+}
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #18263a,
+        #111c2c
+    );
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    min-height: 125px;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted);
+}
+
+.hero-section {
+    background: linear-gradient(
+        120deg,
+        #15283c,
+        #102b35,
+        #0d1727
+    );
+    border: 1px solid #28515c;
+    border-radius: 24px;
+    padding: 45px 36px;
+    margin-bottom: 25px;
+}
+
+.hero-eyebrow {
+    color: #2dd4bf;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    color: #f1f5f9;
+    font-size: clamp(32px, 5vw, 58px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 15px 0;
+}
+
+.hero-description {
+    color: #94a3b8;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 720px;
+}
+
+.brand-title {
+    color: #f1f5f9;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.brand-subtitle {
+    color: #2dd4bf;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.section-label {
+    color: #2dd4bf;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.stButton > button {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+hr {
+    border-color: #26364b;
+}
+
+[data-testid="stHeader"] {
+    background: #0b1220;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 8px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    padding: 10px 12px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: #1a3042;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+    background: rgba(45, 212, 191, 0.12);
+    border-left: 3px solid #2dd4bf;
+}
+
+[data-testid="stSidebar"] input[type="radio"] {
+    accent-color: #2dd4bf;
+}
+
+.hero-section {
+    box-shadow: 0 15px 60px rgba(20, 184, 166, 0.06);
+    overflow: hidden;
+    position: relative;
+}

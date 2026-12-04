@@ -1,0 +1,20 @@
+# Application and trained pipeline
+streamlit==1.67.0
+plotly>=6.1,<7
+numpy>=2.2,<3
+pandas>=2.2,<3
+joblib>=1.4,<2
+scikit-learn==1.9.1
+xgboost==3.4.1
+shap==0.51.0
+
+# Notebooks, PostgreSQL analysis, and verification
+scipy>=1.15,<2
+matplotlib>=3.10,<4
+seaborn>=0.13,<0.14
+kaleido>=1.0,<2
+jupyterlab>=4,<5
+nbformat>=5.10,<6
+python-dotenv>=1,<2
+psycopg[binary]>=3.2,<4
+pytest>=8,<10
