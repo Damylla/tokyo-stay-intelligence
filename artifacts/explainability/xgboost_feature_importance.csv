@@ -1,0 +1,190 @@
+feature,gain,weight,cover,gain_share_pct
+numerical__accommodates,129.868408203125,198.0,7235.80322265625,16.0129461976724
+binary__is_shared_bathroom,105.98013305664062,70.0,8333.8427734375,13.067490332243192
+numerical__bedrooms,36.633548736572266,170.0,8163.43505859375,4.516964926766738
+numerical__capacity_amenities_interaction,29.7999267578125,382.0,5401.345703125,3.6743703143036384
+categorical__property_type_Shared room in rental unit,21.47732162475586,5.0,1085.5999755859375,2.64818211300018
+categorical__room_type_Shared room,20.830652236938477,69.0,6899.173828125,2.5684469236798857
+numerical__guests_per_bedroom,17.44830322265625,151.0,5963.10595703125,2.1513988244782793
+numerical__nearest_landmark_distance_km,17.398038864135742,333.0,5266.85302734375,2.1452011627082936
+categorical__room_type_Private room,14.813918113708496,19.0,576.1578979492188,1.8265756623467313
+categorical__neighbourhood_cleansed_Minato Ku,13.163454055786133,33.0,3665.9091796875,1.6230712648849097
+numerical__distance_to_shibuya_station_km,12.977887153625488,484.0,3895.01025390625,1.6001906208431382
+numerical__bathroom_count,10.36935043334961,108.0,4726.111328125,1.2785545991626528
+numerical__beds,9.943835258483887,83.0,3887.204833984375,1.226088016290853
+numerical__bathrooms_per_guest,9.9415283203125,103.0,3415.8349609375,1.2258035677684533
+categorical__nearest_landmark_tokyo_station,9.64674186706543,26.0,6220.84619140625,1.1894560088743389
+binary__has_bidet,8.846772193908691,76.0,9418.1318359375,1.0908186919681924
+categorical__room_type_Entire home/apt,8.784228324890137,39.0,2299.05126953125,1.0831069503410684
+numerical__distance_to_tokyo_station_km,8.57738971710205,505.0,3682.091064453125,1.0576034769102423
+numerical__distance_to_shinjuku_station_km,8.093700408935547,458.0,4084.956298828125,0.9979639465947144
+numerical__minimum_nights,8.042659759521484,509.0,5752.60693359375,0.9916705671326107
+categorical__nearest_landmark_shinjuku_station,7.126045227050781,13.0,1229.6153564453125,0.8786507850659755
+categorical__room_type_superhost_Shared room_1,6.8920745849609375,5.0,608.0,0.8498018959831155
+categorical__room_type_kitchen_Entire home/apt_1,6.868043899536133,63.0,7014.5078125,0.8468388807423441
+categorical__room_type_kitchen_Shared room_1,6.763368606567383,11.0,3150.636474609375,0.833932278915728
+numerical__review_scores_rating,6.543270587921143,290.0,6969.02392578125,0.8067939026195924
+categorical__property_type_Entire home,6.380421161651611,50.0,5885.43994140625,0.7867143533492481
+numerical__latitude,6.342379570007324,442.0,3370.69677734375,0.7820237748729105
+numerical__host_listings_count,6.208380699157715,642.0,3090.412841796875,0.7655015371774462
+binary__long_stay_friendly,6.120361328125,26.0,12215.615234375,0.7546486325164808
+binary__has_tv,6.110062599182129,70.0,4119.3427734375,0.7533787856403363
+numerical__host_portfolio_log,5.826457977294922,150.0,2391.126708984375,0.7184099613163482
+numerical__review_count_log,5.811654567718506,123.0,2510.7236328125,0.716584681370524
+numerical__availability_365,5.646115779876709,564.0,2863.496337890625,0.6961735302675354
+numerical__missingindicator_review_scores_rating,5.581058502197266,17.0,2317.470703125,0.6881518820340515
+categorical__property_type_Private room in condo,5.454502105712891,2.0,2591.0,0.6725473112541747
+categorical__neighbourhood_cleansed_Sumida Ku,5.305182456970215,25.0,1653.8399658203125,0.6541360014163579
+categorical__neighbourhood_cleansed_Suginami Ku,5.012116432189941,1.0,356.0,0.6180005736236939
+categorical__property_type_Entire rental unit,5.003178596496582,44.0,1659.477294921875,0.6168985266820115
+categorical__room_type_superhost_Private room_0,4.564757823944092,33.0,2462.848388671875,0.5628406665760765
+numerical__availability_ratio,4.515293598175049,154.0,3162.0390625,0.5567416622307676
+numerical__comfort_amenities_count,4.460231781005859,55.0,2343.745361328125,0.549952467475279
+numerical__hosts_time_as_host_years,4.410611629486084,226.0,3917.305419921875,0.5438342372790349
+categorical__property_type_Room in boutique hotel,4.148742198944092,33.0,7001.0,0.5115453907450468
+categorical__room_type_kitchen_Entire home/apt_0,4.139151573181152,2.0,4194.5,0.5103628539259017
+numerical__number_of_reviews,3.9990737438201904,408.0,2396.656982421875,0.4930910726198932
+categorical__property_type_Entire serviced apartment,3.9665114879608154,17.0,3878.529296875,0.4890761034802432
+categorical__neighbourhood_cleansed_Taito Ku,3.950878143310547,12.0,3661.083251953125,0.48714849144404365
+categorical__room_type_kitchen_Private room_1,3.8743577003479004,5.0,1061.0,0.4777134197962383
+binary__has_self_checkin,3.8062167167663574,63.0,3036.0,0.46931154655358565
+numerical__distance_to_sensoji_km,3.7968764305114746,239.0,3522.313720703125,0.468159876926309
+categorical__property_type_Room in hotel,3.7946269512176514,37.0,4757.5947265625,0.4678825131593764
+numerical__longitude,3.7853891849517822,284.0,2399.774658203125,0.4667434843821031
+binary__has_kitchen,3.744495391845703,22.0,3201.5,0.46170122569974376
+categorical__room_type_superhost_Entire home/apt_1,3.717503547668457,54.0,5633.0927734375,0.4583730956751563
+categorical__room_type_superhost_Private room_1,3.6700215339660645,21.0,751.5714111328125,0.4525185006947948
+binary__has_bathtub,3.6572601795196533,22.0,421.4545593261719,0.45094500884264094
+categorical__neighbourhood_cleansed_Bunkyo Ku,3.571812152862549,13.0,3802.6923828125,0.44040915433815364
+categorical__neighbourhood_cleansed_Ota Ku,3.553492546081543,6.0,17231.833984375,0.43815032263454223
+categorical__neighbourhood_cleansed_Shinagawa Ku,3.517427682876587,25.0,8540.48046875,0.4337034773846635
+numerical__amenities_per_guest,3.476365566253662,285.0,3662.79296875,0.42864046419043833
+numerical__reviews_per_month,3.4151411056518555,392.0,6168.81396484375,0.42109140736312406
+categorical__room_type_superhost_Entire home/apt_0,3.33705472946167,32.0,1196.71875,0.41146325408084977
+numerical__missingindicator_reviews_per_month,3.154995918273926,1.0,1580.0,0.38901516228779587
+categorical__room_type_superhost_Shared room_0,3.0914154052734375,13.0,10850.154296875,0.3811756010890106
+numerical__amenities_count,2.9833216667175293,231.0,4828.48046875,0.36784750040809866
+categorical__property_type_Private room in home,2.8932061195373535,28.0,10461.107421875,0.3567361344605545
+categorical__neighbourhood_cleansed_Shibuya Ku,2.8476293087005615,7.0,898.2857055664062,0.3511164535089751
+binary__host_is_superhost,2.767186403274536,58.0,1826.77587890625,0.3411977370605787
+binary__has_rice_maker,2.7611777782440186,33.0,1130.272705078125,0.34045686566108346
+categorical__neighbourhood_cleansed_Kita Ku,2.7269585132598877,7.0,2276.28564453125,0.3362375851085896
+binary__has_microwave,2.578054428100586,23.0,1340.6522216796875,0.31787751480927445
+categorical__neighbourhood_cleansed_Shinjuku Ku,2.5157697200775146,9.0,290.0,0.3101977280750656
+categorical__neighbourhood_cleansed_Koto Ku,2.449354887008667,3.0,5190.33349609375,0.3020086914696777
+numerical__missingindicator_beds,2.438974142074585,6.0,919.1666870117188,0.3007287319135305
+binary__has_washer,2.4191322326660156,14.0,4888.0,0.29828219828603303
+categorical__neighbourhood_cleansed_Chuo Ku,2.3818721771240234,9.0,4787.5556640625,0.2936879842429765
+numerical__kitchen_amenities_count,2.3638176918029785,51.0,2502.7255859375,0.2914618423654201
+categorical__property_type_Private room in rental unit,2.2545228004455566,10.0,960.7000122070312,0.27798563795819053
+binary__has_parking,2.236497402191162,39.0,8254.0771484375,0.275763082554356
+categorical__neighbourhood_cleansed_Mitaka Shi,2.2266502380371094,18.0,15349.5,0.27454891421287714
+binary__has_reviews,2.1932764053344727,1.0,116.0,0.27043387657692197
+categorical__room_type_superhost_Hotel room_0,2.178668975830078,6.0,9427.0,0.2686327612327321
+numerical__guests_per_bed,2.170684337615967,128.0,6351.6640625,0.2676482447987549
+categorical__room_type_kitchen_Private room_0,2.155468702316284,14.0,3089.0,0.2657721368769873
+numerical__missingindicator_minimum_nights,2.091409921646118,3.0,1532.6666259765625,0.25787360464307035
+categorical__neighbourhood_cleansed_Edogawa Ku,2.0620334148406982,4.0,1272.75,0.2542514425679413
+binary__has_heating,2.002911329269409,38.0,1565.2894287109375,0.2469616113576712
+binary__host_identity_verified,1.9828389883041382,6.0,2554.833251953125,0.24448666521499196
+categorical__neighbourhood_cleansed_Nakano Ku,1.9678915739059448,13.0,13043.845703125,0.24264362928451208
+categorical__room_type_Hotel room,1.9401191473007202,3.0,2400.333251953125,0.2392192524159461
+categorical__neighbourhood_cleansed_Hachioji Shi,1.931778907775879,1.0,116.0,0.23819088987085277
+categorical__neighbourhood_cleansed_Setagaya Ku,1.9007833003997803,13.0,11764.9228515625,0.23436909055764843
+categorical__property_type_Room in aparthotel,1.871087670326233,1.0,15524.0,0.23070758016221835
+categorical__neighbourhood_cleansed_Akiruno Shi,1.869010090827942,8.0,14639.25,0.2304514118670354
+categorical__neighbourhood_cleansed_Itabashi Ku,1.8395776748657227,2.0,21559.5,0.22682235611905566
+categorical__nearest_landmark_sensoji,1.833437204360962,4.0,529.5,0.2260652279985097
+categorical__property_type_Entire villa,1.8303782939910889,8.0,9230.375,0.2256880603112022
+categorical__nearest_landmark_shibuya_station,1.7769280672073364,7.0,554.2857055664062,0.2190975767780328
+categorical__neighbourhood_cleansed_Toshima Ku,1.7619009017944336,10.0,6944.0,0.2172447074421434
+binary__has_workspace,1.7225940227508545,28.0,208.57142639160156,0.21239811735890476
+categorical__room_type_kitchen_Hotel room_0,1.6335546970367432,8.0,10352.75,0.20141945093906963
+binary__has_refrigerator,1.603357195854187,9.0,486.6666564941406,0.19769605917327465
+binary__work_friendly,1.5723806619644165,13.0,7260.384765625,0.1938766116461174
+categorical__neighbourhood_cleansed_Chofu Shi,1.5643572807312012,8.0,20034.625,0.19288731814673193
+categorical__property_type_Entire condo,1.5470268726348877,1.0,2509.0,0.1907504559469895
+categorical__property_type_Private room in guesthouse,1.401597023010254,7.0,21552.857421875,0.17281876347615802
+categorical__property_type_Private room in ryokan,1.3741780519485474,9.0,21241.111328125,0.16943796814277778
+categorical__neighbourhood_cleansed_Arakawa Ku,1.2580506801605225,3.0,14444.6669921875,0.15511930987748
+binary__has_wifi,1.2457307577133179,2.0,171.5,0.15360024717365428
+categorical__neighbourhood_cleansed_Higashimurayama Shi,1.1750684976577759,5.0,21376.0,0.14488749721289743
+categorical__neighbourhood_cleansed_Musashino Shi,1.172499179840088,4.0,21122.0,0.14457069693368704
+categorical__neighbourhood_cleansed_Nerima Ku,1.0526942014694214,1.0,18375.0,0.12979858492117818
+binary__has_air_conditioning,0.9106602668762207,1.0,53.0,0.1122856132573743
+categorical__property_type_Shared room in hotel,0.8207319974899292,7.0,206.57142639160156,0.10119733890908038
+numerical__missingindicator_guests_per_bedroom,0.7764256596565247,4.0,5526.5,0.0957343089562336
+categorical__property_type_Private room in hostel,0.7322125434875488,3.0,7008.66650390625,0.09028277335769214
+categorical__room_type_kitchen_Shared room_0,0.2524547576904297,1.0,36.0,0.031128004941127767
+categorical__property_type_Shared room in hostel,0.24926114082336426,1.0,72.0,0.030734227764862454
+binary__missingindicator_is_shared_bathroom,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Adachi Ku,0.0,0.0,0.0,0.0
+numerical__missingindicator_bathrooms_per_guest,0.0,0.0,0.0,0.0
+numerical__missingindicator_guests_per_bed,0.0,0.0,0.0,0.0
+numerical__missingindicator_bathroom_count,0.0,0.0,0.0,0.0
+numerical__missingindicator_bedrooms,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Fuchu Shi,0.0,0.0,0.0,0.0
+categorical__property_type_Hut,0.0,0.0,0.0,0.0
+categorical__property_type_Entire vacation home,0.0,0.0,0.0,0.0
+categorical__property_type_Entire townhouse,0.0,0.0,0.0,0.0
+categorical__property_type_Entire loft,0.0,0.0,0.0,0.0
+categorical__property_type_Entire place,0.0,0.0,0.0,0.0
+categorical__property_type_Entire cottage,0.0,0.0,0.0,0.0
+categorical__property_type_Entire guest suite,0.0,0.0,0.0,0.0
+categorical__property_type_Entire guesthouse,0.0,0.0,0.0,0.0
+categorical__property_type_Earthen home,0.0,0.0,0.0,0.0
+categorical__property_type_Entire cabin,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Tachikawa Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Nishitokyo Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Okutama Machi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Ome Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Tama Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Akishima Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Hinohara Mura,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Hino Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Higashiyamato Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Higashikurume Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Fussa Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Kiyose Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Inagi Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Katsushika Ku,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Kokubunji Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Koganei Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Kodaira Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Komae Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Machida Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Kunitachi Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Meguro Ku,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Musashimurayama Shi,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Chiyoda Ku,0.0,0.0,0.0,0.0
+categorical__neighbourhood_cleansed_Hamura Shi,0.0,0.0,0.0,0.0
+categorical__property_type_Shared room in kezhan,0.0,0.0,0.0,0.0
+categorical__property_type_Shared room in home,0.0,0.0,0.0,0.0
+categorical__property_type_Shared room in bed and breakfast,0.0,0.0,0.0,0.0
+categorical__property_type_Shared room in hut,0.0,0.0,0.0,0.0
+categorical__property_type_Shared room in guesthouse,0.0,0.0,0.0,0.0
+categorical__property_type_Room in serviced apartment,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in townhouse,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in villa,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in vacation home,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in hut,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in minsu,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in serviced apartment,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in tiny home,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in tower,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in barn,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in bed and breakfast,0.0,0.0,0.0,0.0
+categorical__property_type_Private room,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in guest suite,0.0,0.0,0.0,0.0
+categorical__property_type_Private room in loft,0.0,0.0,0.0,0.0
+categorical__property_type_Shared room in aparthotel,0.0,0.0,0.0,0.0
+categorical__property_type_Room in hostel,0.0,0.0,0.0,0.0
+categorical__property_type_Treehouse,0.0,0.0,0.0,0.0
+categorical__room_type_superhost_Hotel room_1,0.0,0.0,0.0,0.0
+categorical__property_type_Shared room in loft,0.0,0.0,0.0,0.0
+categorical__property_type_Shared room in ryokan,0.0,0.0,0.0,0.0
+categorical__property_type_Shared room in serviced apartment,0.0,0.0,0.0,0.0
+categorical__property_type_Shared room in shepherd's hut,0.0,0.0,0.0,0.0
+categorical__property_type_Tent,0.0,0.0,0.0,0.0
+categorical__property_type_Tiny home,0.0,0.0,0.0,0.0
+categorical__room_type_kitchen_Hotel room_1,0.0,0.0,0.0,0.0

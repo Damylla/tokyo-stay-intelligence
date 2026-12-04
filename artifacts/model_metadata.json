@@ -95,5 +95,14 @@
         "r2": 0.05984335702156396,
         "mean_error": 4553.208341317057,
         "baseline_improvement_pct": 29.335115426622426
+    },
+    "explainability": {
+        "completed": true,
+        "method": "SHAP TreeExplainer",
+        "output_scale": "log1p price",
+        "sample_size": 1000,
+        "engineered_importance_share_pct": 42.371449236800004,
+        "spearman_rank_correlation": 0.9276310603074498,
+        "top_10_overlap": 5
     }
 }
